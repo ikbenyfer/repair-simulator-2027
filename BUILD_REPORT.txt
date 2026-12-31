@@ -1,0 +1,25 @@
+REPAIR SIMULATOR 2027 - BUILD REPORT, 31 December 2026
+
+File      RepairSimulator-x86_64.AppImage, 190,200,312 bytes
+SHA-256   953e0fa61fca09de4d6469e22f4c9efc926bbae615436192398d5af4cd74f25b
+Made with Unity 6000.3.30f1 (Linux x86_64 player), Blender 5.2.6, appimagetool on Linux
+
+TESTED ON LINUX (this exact file, Arch Linux container, no network, virtual screen, no graphics card, OpenGL)
+  Package check            passed
+  First day, controller    passed (17 checks)
+  Touchscreen              passed (16 checks)
+  4 random repairs         passed (2 desktops, 2 laptops)
+  Without a graphics card the world was drawn only for the screenshots,
+  so these runs say nothing about the frame rate.
+
+TESTED ON WINDOWS (same project; GTX 1080)
+  Core rules               21 of 21 passed (run before the last small input fixes)
+  Vulkan                   story, touch, workshops, menus and repairs of 7 device types passed,
+                           on the build before the last tap fix
+  Last build               story, touch, and desktop and laptop repairs passed, also slowed to 5-16 fps.
+                           The story at 5 fps ran out of test time after 16 checks, without a failed check.
+
+NOT TESTED
+  A real Steam Deck (LCD or OLED), its controls, touchscreen and Gaming Mode
+  The real frame rate on a Steam Deck
+  Vulkan on Linux
