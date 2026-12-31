@@ -1,25 +1,22 @@
-REPAIR SIMULATOR 2027 - BUILD REPORT, 31 December 2026
+REPAIR SIMULATOR 2027 v1.1.0 - BUILD REPORT, 31 December 2026
 
-File      RepairSimulator-x86_64.AppImage, 190,200,312 bytes
-SHA-256   953e0fa61fca09de4d6469e22f4c9efc926bbae615436192398d5af4cd74f25b
-Made with Unity 6000.3.30f1 (Linux x86_64 player), Blender 5.2.6, appimagetool on Linux
+RepairSimulator-x86_64.AppImage   190,245,368 bytes
+  SHA-256 3edb0d96251d186aacb5008f415e9b9ddb5a7ecb23b6849856c00be51f18c55d
+RepairSimulator-Windows.zip       207,743,295 bytes
+  SHA-256 c8c862bcb3266e763f0e8a47255071d1b565c7b239de4ac2243608a5263183ed
+Made with Unity 6000.3.30f1, Blender 5.2.6, appimagetool on Linux
 
-TESTED ON LINUX (this exact file, Arch Linux container, no network, virtual screen, no graphics card, OpenGL)
-  Package check            passed
-  First day, controller    passed (17 checks)
-  Touchscreen              passed (16 checks)
-  4 random repairs         passed (2 desktops, 2 laptops)
-  Without a graphics card the world was drawn only for the screenshots,
-  so these runs say nothing about the frame rate.
+TESTED ON LINUX (this exact AppImage, Arch Linux container, virtual screen, no graphics card, OpenGL)
+  Package check, first day with controller, touchscreen, 4 random repairs: passed
+  4 repairs by a player that only follows the hint: passed
+  Update button: replaces the file with a local test release; a damaged download changes nothing: passed
+  Without a graphics card the world was drawn only for the screenshots, so this says nothing about the frame rate.
 
-TESTED ON WINDOWS (same project; GTX 1080)
-  Core rules               21 of 21 passed (run before the last small input fixes)
-  Vulkan                   story, touch, workshops, menus and repairs of 7 device types passed,
-                           on the build before the last tap fix
-  Last build               story, touch, and desktop and laptop repairs passed, also slowed to 5-16 fps.
-                           The story at 5 fps ran out of test time after 16 checks, without a failed check.
+TESTED ON WINDOWS (GTX 1080)
+  Core rules 21 of 21, story, touchscreen, workshops, menus, repairs of all 8 device types: passed
+  12 repairs by a player that only follows the hint: passed
+  The unpacked zip itself: story and 2 hint repairs passed. All tests ran without a visible window.
 
 NOT TESTED
-  A real Steam Deck (LCD or OLED), its controls, touchscreen and Gaming Mode
-  The real frame rate on a Steam Deck
-  Vulkan on Linux
+  A real Steam Deck, its real frame rate, Vulkan on Linux
+  Downloading an update from GitHub itself: this needs a public release page

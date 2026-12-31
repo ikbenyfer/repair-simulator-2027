@@ -4,7 +4,11 @@
 
 Repair electronics in your own garage and grow it into a refurbishment company. Made for Steam Deck; also runs on 64-bit Linux desktops.
 
-**Download:** get `RepairSimulator-x86_64.AppImage` from Releases.
+**Download** from Releases:
+- Steam Deck and Linux: `RepairSimulator-x86_64.AppImage`
+- Windows: `RepairSimulator-Windows.zip` (unpack it, start `RepairSimulator.exe`; Windows may warn because the game is not signed)
+
+New here? The green hint on the right of the repair screen shows every step. The Update button in the main menu gets the newest version (on Windows it opens the download page).
 
 ## Steam Deck
 1. Copy the file to the Deck, for example to `/home/deck/Games`.
