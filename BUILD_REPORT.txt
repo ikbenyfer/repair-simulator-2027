@@ -10,6 +10,7 @@ TESTED ON LINUX (this exact AppImage, Arch Linux container, virtual screen, no g
   Package check, first day with controller, touchscreen, 4 random repairs: passed
   4 repairs by a player that only follows the hint: passed
   Update button: replaces the file with a local test release; a damaged download changes nothing: passed
+  Update button with the real GitHub page (after it became public): sees that it is the newest version, and downloads and installs the 190 MB file: passed
   Without a graphics card the world was drawn only for the screenshots, so this says nothing about the frame rate.
 
 TESTED ON WINDOWS (GTX 1080)
@@ -19,4 +20,3 @@ TESTED ON WINDOWS (GTX 1080)
 
 NOT TESTED
   A real Steam Deck, its real frame rate, Vulkan on Linux
-  Downloading an update from GitHub itself: this needs a public release page
