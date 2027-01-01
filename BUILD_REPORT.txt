@@ -1,22 +1,20 @@
-REPAIR SIMULATOR 2027 v1.1.0 - BUILD REPORT, 31 December 2026
+REPAIR SIMULATOR 2027 v1.2.0 - BUILD REPORT, 1 January 2027
 
-RepairSimulator-x86_64.AppImage   190,245,368 bytes
-  SHA-256 3edb0d96251d186aacb5008f415e9b9ddb5a7ecb23b6849856c00be51f18c55d
-RepairSimulator-Windows.zip       207,743,295 bytes
-  SHA-256 c8c862bcb3266e763f0e8a47255071d1b565c7b239de4ac2243608a5263183ed
+RepairSimulator-x86_64.AppImage   239999480 bytes
+  SHA-256 c2cef0313ff6011a8db2d425ce15cd62e2bb6d3c876c62688a0a4fa51becad6a
+RepairSimulator-Windows.zip       262043915 bytes
+  SHA-256 28a4557e4d09b235a0d6a930746c4b98f3ff75b9e63262ffc8fc8a2e5306fb11
+
 Made with Unity 6000.3.30f1, Blender 5.2.6, appimagetool on Linux
 
-TESTED ON LINUX (this exact AppImage, Arch Linux container, virtual screen, no graphics card, OpenGL)
-  Package check, first day with controller, touchscreen, 4 random repairs: passed
-  4 repairs by a player that only follows the hint: passed
-  Update button: replaces the file with a local test release; a damaged download changes nothing: passed
-  Update button with the real GitHub page (after it became public): sees that it is the newest version, and downloads and installs the 190 MB file: passed
-  Without a graphics card the world was drawn only for the screenshots, so this says nothing about the frame rate.
+TESTED ON WINDOWS (GTX 1080, without a visible window)
+  Core rules 39 tests, 15 towns and villages: passed
+  Walking to shops, buying, travelling, moving house, saving (Heemskerk, Amsterdam): passed
+  Places downloaded like a player does: Graft, Rhenoy, Witharen, Halvinkhuizen, Honthem, Molenstad, Urk, Castricum, Wommels: passed
+  Repairs of all 8 device types by a player that only follows the hint: passed
 
-TESTED ON WINDOWS (GTX 1080)
-  Core rules 21 of 21, story, touchscreen, workshops, menus, repairs of all 8 device types: passed
-  12 repairs by a player that only follows the hint: passed
-  The unpacked zip itself: story and 2 hint repairs passed. All tests ran without a visible window.
+ON LINUX
+  The package was checked when it was made. The play tests on Linux were started after publishing.
 
 NOT TESTED
   A real Steam Deck, its real frame rate, Vulkan on Linux
