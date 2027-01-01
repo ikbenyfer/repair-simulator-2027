@@ -13,8 +13,10 @@ TESTED ON WINDOWS (GTX 1080, without a visible window)
   Places downloaded like a player does: Graft, Rhenoy, Witharen, Halvinkhuizen, Honthem, Molenstad, Urk, Castricum, Wommels: passed
   Repairs of all 8 device types by a player that only follows the hint: passed
 
-ON LINUX
-  The package was checked when it was made. The play tests on Linux were started after publishing.
+TESTED ON LINUX AFTER PUBLISHING (this exact AppImage, Arch Linux container, no graphics card, OpenGL)
+  Walking, shopping and moving house in Heemskerk, 4 random repairs, 4 repairs with only the hint, Update button: passed
+  First day with controller: one check still expected the old page order without the city map; the rest passed
+  Touchscreen: the test did not know the new town list and stopped there. With a corrected test both passed on Windows; not repeated on Linux
 
 NOT TESTED
   A real Steam Deck, its real frame rate, Vulkan on Linux
